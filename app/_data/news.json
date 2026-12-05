@@ -7726,5 +7726,51 @@
       "行业动态"
     ],
     "url": "https://www.c114.com.cn/video/5918/a1322163.html"
+  },
+  {
+    "id": 10691,
+    "date": "2026-12-05",
+    "title": "射频测试技术系列讲座 – 信号分析基础",
+    "source": "电子发烧友",
+    "summary": "电子发烧友 首页",
+    "tags": [
+      "行业动态",
+      "电子/硬件"
+    ],
+    "url": "https://webinar.elecfans.com/1062.html"
+  },
+  {
+    "id": 10692,
+    "date": "2026-12-05",
+    "title": "射频测试技术系列讲座 – 信号产生与调制",
+    "source": "电子发烧友",
+    "summary": "电子发烧友 首页",
+    "tags": [
+      "行业动态",
+      "电子/硬件"
+    ],
+    "url": "https://webinar.elecfans.com/1061.html"
+  },
+  {
+    "id": 10693,
+    "date": "2026-12-05",
+    "title": "高阶自智网络走进运维一线中国移动主导项目获中国通信学会科技进步一等奖",
+    "source": "C114通信网",
+    "summary": "C114 首页",
+    "tags": [
+      "行业动态"
+    ],
+    "url": "https://www.c114.com.cn/local/2787/a1322207.html"
+  },
+  {
+    "id": 10694,
+    "date": "2026-12-05",
+    "title": "刘光毅：6G通感算智融合不是概念叠加，而是需求使然",
+    "source": "C114通信网",
+    "summary": "C114 首页",
+    "tags": [
+      "行业动态"
+    ],
+    "url": "https://www.c114.com.cn/video/5918/a1322160.html"
   }
 ]
