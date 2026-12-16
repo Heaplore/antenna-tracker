@@ -56,9 +56,9 @@
             105.35,
             105.0,
             105.34,
-            105.19
+            103.85
           ],
-          "stockCurrent": 105.19,
+          "stockCurrent": 103.85,
           "stock52Low": 98.7,
           "stock52High": 109.68,
           "rank": 1
@@ -112,9 +112,9 @@
             6.78,
             6.92,
             6.92,
-            6.94
+            6.93
           ],
-          "stockCurrent": 6.94,
+          "stockCurrent": 6.93,
           "stock52Low": 6.61,
           "stock52High": 7.34,
           "rank": 2
@@ -168,10 +168,10 @@
             4.2,
             4.21,
             4.23,
-            4.19
+            4.18
           ],
-          "stockCurrent": 4.19,
-          "stock52Low": 4.19,
+          "stockCurrent": 4.18,
+          "stock52Low": 4.18,
           "stock52High": 4.53,
           "rank": 3
         },
@@ -2377,9 +2377,9 @@
             27.0,
             27.11,
             27.23,
-            27.1
+            27.27
           ],
-          "stockCurrent": 27.1,
+          "stockCurrent": 27.27,
           "stock52Low": 25.43,
           "stock52High": 28.85,
           "rank": 2
@@ -2406,10 +2406,10 @@
           "isKey": false,
           "stockPrices": [
             14.84,
-            9.78
+            9.82
           ],
-          "stockCurrent": 9.78,
-          "stock52Low": 9.78,
+          "stockCurrent": 9.82,
+          "stock52Low": 9.82,
           "stock52High": 14.84,
           "rank": 4
         },
@@ -2435,11 +2435,11 @@
           "isKey": false,
           "stockPrices": [
             6.64,
-            7.45
+            7.54
           ],
-          "stockCurrent": 7.45,
+          "stockCurrent": 7.54,
           "stock52Low": 6.64,
-          "stock52High": 7.45,
+          "stock52High": 7.54,
           "rank": 3
         },
         {
@@ -5623,9 +5623,9 @@
             250.88,
             248.98,
             250.0,
-            244.1
+            254.5
           ],
-          "stockCurrent": 244.1,
+          "stockCurrent": 254.5,
           "stock52Low": 198.1,
           "stock52High": 283.38
         },
@@ -5683,9 +5683,9 @@
             41.9,
             40.95,
             40.38,
-            40.31
+            41.05
           ],
-          "stockCurrent": 40.31,
+          "stockCurrent": 41.05,
           "stock52Low": 35.66,
           "stock52High": 51.27
         },
@@ -5743,9 +5743,9 @@
             44.7,
             43.75,
             44.19,
-            44.12
+            45.52
           ],
-          "stockCurrent": 44.12,
+          "stockCurrent": 45.52,
           "stock52Low": 42.48,
           "stock52High": 52.98
         },
@@ -5802,9 +5802,9 @@
             44.75,
             45.42,
             45.8,
-            46.32
+            47.42
           ],
-          "stockCurrent": 46.32,
+          "stockCurrent": 47.42,
           "stock52Low": 44.75,
           "stock52High": 51.68
         },
@@ -5861,9 +5861,9 @@
             72.75,
             73.35,
             74.11,
-            73.7
+            77.12
           ],
-          "stockCurrent": 73.7,
+          "stockCurrent": 77.12,
           "stock52Low": 67.6,
           "stock52High": 93.69
         },
@@ -5920,9 +5920,9 @@
             6.84,
             6.81,
             6.75,
-            6.65
+            6.78
           ],
-          "stockCurrent": 6.65,
+          "stockCurrent": 6.78,
           "stock52Low": 6.23,
           "stock52High": 7.89
         },
@@ -5979,9 +5979,9 @@
             8.67,
             8.78,
             8.7,
-            8.53
+            8.59
           ],
-          "stockCurrent": 8.53,
+          "stockCurrent": 8.59,
           "stock52Low": 8.12,
           "stock52High": 9.76
         },
@@ -6038,11 +6038,11 @@
             91.34,
             90.8,
             99.88,
-            104.98
+            109.87
           ],
-          "stockCurrent": 104.98,
+          "stockCurrent": 109.87,
           "stock52Low": 75.72,
-          "stock52High": 107.0
+          "stock52High": 109.87
         },
         {
           "id": "eam006",
@@ -6213,9 +6213,9 @@
             34.24,
             34.91,
             35.06,
-            34.75
+            34.82
           ],
-          "stockCurrent": 34.75,
+          "stockCurrent": 34.82,
           "stock52Low": 32.49,
           "stock52High": 36.2
         },
@@ -6244,11 +6244,11 @@
           "isKey": true,
           "stockPrices": [
             53.16,
-            70.39
+            72.13
           ],
-          "stockCurrent": 70.39,
+          "stockCurrent": 72.13,
           "stock52Low": 53.16,
-          "stock52High": 70.39
+          "stock52High": 72.13
         },
         {
           "id": "con003",
@@ -6301,9 +6301,9 @@
             19.82,
             19.97,
             19.9,
-            19.62
+            19.93
           ],
-          "stockCurrent": 19.62,
+          "stockCurrent": 19.93,
           "stock52Low": 18.67,
           "stock52High": 24.11
         },
@@ -6357,9 +6357,9 @@
             47.3,
             47.6,
             47.77,
-            46.9
+            47.2
           ],
-          "stockCurrent": 46.9,
+          "stockCurrent": 47.2,
           "stock52Low": 37.78,
           "stock52High": 53.48
         },
@@ -6413,9 +6413,9 @@
             3.93,
             3.94,
             3.88,
-            3.81
+            3.86
           ],
-          "stockCurrent": 3.81,
+          "stockCurrent": 3.86,
           "stock52Low": 3.52,
           "stock52High": 4.25
         },
@@ -6525,9 +6525,9 @@
             14.98,
             14.94,
             15.0,
-            14.92
+            14.99
           ],
-          "stockCurrent": 14.92,
+          "stockCurrent": 14.99,
           "stock52Low": 13.62,
           "stock52High": 16.73
         },
@@ -6607,9 +6607,9 @@
             34.27,
             34.33,
             34.59,
-            34.87
+            34.8
           ],
-          "stockCurrent": 34.87,
+          "stockCurrent": 34.8,
           "stock52Low": 32.8,
           "stock52High": 35.52
         },
@@ -6709,9 +6709,9 @@
             32.1,
             32.44,
             32.51,
-            31.99
+            34.46
           ],
-          "stockCurrent": 31.99,
+          "stockCurrent": 34.46,
           "stock52Low": 26.69,
           "stock52High": 37.51
         },
@@ -6916,9 +6916,9 @@
             33.0,
             32.92,
             32.79,
-            32.55
+            33.12
           ],
-          "stockCurrent": 32.55,
+          "stockCurrent": 33.12,
           "stock52Low": 29.7,
           "stock52High": 37.26
         },
@@ -6973,9 +6973,9 @@
             37.88,
             37.19,
             37.08,
-            36.49
+            37.23
           ],
-          "stockCurrent": 36.49,
+          "stockCurrent": 37.23,
           "stock52Low": 28.09,
           "stock52High": 40.34
         },
@@ -7055,9 +7055,9 @@
             29.25,
             29.23,
             29.25,
-            28.72
+            29.24
           ],
-          "stockCurrent": 28.72,
+          "stockCurrent": 29.24,
           "stock52Low": 23.13,
           "stock52High": 32.62
         },
@@ -7114,9 +7114,9 @@
             8.67,
             8.78,
             8.7,
-            8.53
+            8.59
           ],
-          "stockCurrent": 8.53,
+          "stockCurrent": 8.59,
           "stock52Low": 8.12,
           "stock52High": 9.76
         },
@@ -7173,9 +7173,9 @@
             6.84,
             6.81,
             6.75,
-            6.66
+            6.78
           ],
-          "stockCurrent": 6.66,
+          "stockCurrent": 6.78,
           "stock52Low": 6.23,
           "stock52High": 7.89
         },
@@ -7362,9 +7362,9 @@
             34.77,
             34.81,
             34.64,
-            34.32
+            34.7
           ],
-          "stockCurrent": 34.32,
+          "stockCurrent": 34.7,
           "stock52Low": 30.2,
           "stock52High": 39.2
         },
@@ -7419,9 +7419,9 @@
             16.79,
             16.55,
             16.44,
-            16.14
+            16.84
           ],
-          "stockCurrent": 16.14,
+          "stockCurrent": 16.84,
           "stock52Low": 15.38,
           "stock52High": 20.26
         },
@@ -7592,9 +7592,9 @@
             44.7,
             43.75,
             44.19,
-            44.12
+            45.52
           ],
-          "stockCurrent": 44.12,
+          "stockCurrent": 45.52,
           "stock52Low": 42.48,
           "stock52High": 52.98
         },
@@ -7651,9 +7651,9 @@
             72.75,
             73.35,
             74.11,
-            73.69
+            77.12
           ],
-          "stockCurrent": 73.69,
+          "stockCurrent": 77.12,
           "stock52Low": 67.6,
           "stock52High": 93.69
         }

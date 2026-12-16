@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:32:10+08:00",
+  "generatedAt": "2026-12-17T01:28:22+08:00",
   "configVersion": "insights-v1.0",
   "mode": "derived-only",
   "dimensions": {
@@ -80,7 +80,7 @@
           "type": "新闻热度",
           "severity": "medium",
           "title": "本周行业动态",
-          "summary": "过去 7 天共 29 条新闻入库（2026-12-09 ~ 2026-12-16）。",
+          "summary": "过去 7 天共 33 条新闻入库（2026-12-10 ~ 2026-12-17）。",
           "recommendation": "持续跟踪交付相关动态，关注供应链、客户、订单类信号。",
           "data_sources": [
             "news.json"
@@ -91,7 +91,7 @@
           "type": "话题雷达",
           "severity": "low",
           "title": "行业话题热度 TOP 5",
-          "summary": "行业动态×742；射频/微波×102；5G/6G×4；电子/硬件×3",
+          "summary": "行业动态×746；射频/微波×103；5G/6G×4；电子/硬件×3",
           "recommendation": "行业关注焦点，反映产业链上下游热点议题。",
           "data_sources": [
             "news.json"
@@ -113,7 +113,7 @@
           "type": "信源管理",
           "severity": "low",
           "title": "信息来源分布",
-          "summary": "通信世界网×349；C114通信网×288；与非网RF社区×62；微波射频网×20；RFASK射频问问×20",
+          "summary": "通信世界网×352；C114通信网×288；与非网RF社区×63；微波射频网×20；RFASK射频问问×20",
           "recommendation": "覆盖度评估：监控站点均衡度反映信息源信任度。",
           "data_sources": [
             "news.json"
