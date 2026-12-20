@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:39:53+08:00",
+  "generatedAt": "2026-12-20T20:44:42+08:00",
   "configVersion": "insights-v1.0",
   "mode": "derived-only",
   "dimensions": {
@@ -80,7 +80,7 @@
           "type": "新闻热度",
           "severity": "medium",
           "title": "本周行业动态",
-          "summary": "过去 7 天共 24 条新闻入库（2026-12-12 ~ 2026-12-19）。",
+          "summary": "过去 7 天共 22 条新闻入库（2026-12-13 ~ 2026-12-20）。",
           "recommendation": "持续跟踪交付相关动态，关注供应链、客户、订单类信号。",
           "data_sources": [
             "news.json"
