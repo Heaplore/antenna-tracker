@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:14:09+08:00",
+  "generatedAt": "2026-12-25T22:10:32+08:00",
   "configVersion": "insights-v1.0",
   "mode": "derived-only",
   "dimensions": {
@@ -80,7 +80,7 @@
           "type": "新闻热度",
           "severity": "medium",
           "title": "本周行业动态",
-          "summary": "过去 7 天共 35 条新闻入库（2026-12-17 ~ 2026-12-24）。",
+          "summary": "过去 7 天共 37 条新闻入库（2026-12-18 ~ 2026-12-25）。",
           "recommendation": "持续跟踪交付相关动态，关注供应链、客户、订单类信号。",
           "data_sources": [
             "news.json"
@@ -91,7 +91,7 @@
           "type": "话题雷达",
           "severity": "low",
           "title": "行业话题热度 TOP 5",
-          "summary": "行业动态×781；射频/微波×106；5G/6G×4；电子/硬件×3",
+          "summary": "行业动态×789；射频/微波×109；5G/6G×4；电子/硬件×3",
           "recommendation": "行业关注焦点，反映产业链上下游热点议题。",
           "data_sources": [
             "news.json"
@@ -102,7 +102,7 @@
           "type": "快讯",
           "severity": "low",
           "title": "最新 3 条动态",
-          "summary": "中国电信2026年核心路由器集采：华为、中兴入围 | 2500亿美元！SpaceX成英伟达最大客户 | 【12.24】社区精彩推荐+每日知识点打卡",
+          "summary": "专利视角下6G技术竞争态势分析 | 530亿！中国移动成立智算科技公司 | 中国移动5G-A无源物联网项目入选国家首批支持民企参与的重大应用场景清单",
           "recommendation": "优先查阅最新头条，跟踪行业短期节奏。",
           "data_sources": [
             "news.json"
@@ -113,7 +113,7 @@
           "type": "信源管理",
           "severity": "low",
           "title": "信息来源分布",
-          "summary": "通信世界网×368；C114通信网×304；与非网RF社区×66；微波射频网×20；RFASK射频问问×20",
+          "summary": "通信世界网×372；C114通信网×305；与非网RF社区×69；微波射频网×20；RFASK射频问问×20",
           "recommendation": "覆盖度评估：监控站点均衡度反映信息源信任度。",
           "data_sources": [
             "news.json"
