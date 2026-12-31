@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-30",
+  "lastUpdate": "2026-12-31",
   "summary": "中国天线产业已形成完整5层供应链体系。上游运营商集采主导需求侧；主设备商整合天线+射频一体化；天线整机厂商竞争激烈；零部件层涵盖馈电网络、电调模块、电机、连接器、天线罩、滤波器/双工器、PCB等核心品类。2026年行业整体呈现需求强劲、竞争加剧、利润承压的态势。",
   "supplyChain": {
     "tier1_operators": {
@@ -27,7 +27,6 @@
           "location": "北京",
           "isKey": true,
           "stockPrices": [
-            107.8,
             108.71,
             107.75,
             107.77,
@@ -56,9 +55,10 @@
             104.65,
             106.25,
             104.94,
-            106.86
+            106.86,
+            106.52
           ],
-          "stockCurrent": 106.86,
+          "stockCurrent": 106.52,
           "stock52Low": 102.6,
           "stock52High": 109.68,
           "rank": 1
@@ -83,7 +83,6 @@
           "location": "北京",
           "isKey": true,
           "stockPrices": [
-            7.15,
             7.34,
             7.03,
             7.01,
@@ -112,6 +111,7 @@
             7.15,
             7.24,
             7.14,
+            7.25,
             7.25
           ],
           "stockCurrent": 7.25,
@@ -139,7 +139,6 @@
           "location": "北京",
           "isKey": true,
           "stockPrices": [
-            4.49,
             4.53,
             4.5,
             4.48,
@@ -168,9 +167,10 @@
             4.23,
             4.34,
             4.28,
-            4.37
+            4.37,
+            4.42
           ],
-          "stockCurrent": 4.37,
+          "stockCurrent": 4.42,
           "stock52Low": 4.16,
           "stock52High": 4.53,
           "rank": 3
@@ -2348,7 +2348,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            27.14,
             26.3,
             26.64,
             26.67,
@@ -2377,9 +2376,10 @@
             26.91,
             26.66,
             27.12,
-            27.0
+            27.0,
+            28.19
           ],
-          "stockCurrent": 27.0,
+          "stockCurrent": 28.19,
           "stock52Low": 25.43,
           "stock52High": 28.35,
           "rank": 2
@@ -2406,10 +2406,10 @@
           "isKey": false,
           "stockPrices": [
             14.84,
-            10.65
+            10.59
           ],
-          "stockCurrent": 10.65,
-          "stock52Low": 10.65,
+          "stockCurrent": 10.59,
+          "stock52Low": 10.59,
           "stock52High": 14.84,
           "rank": 4
         },
@@ -2435,11 +2435,11 @@
           "isKey": false,
           "stockPrices": [
             6.64,
-            8.26
+            8.16
           ],
-          "stockCurrent": 8.26,
+          "stockCurrent": 8.16,
           "stock52Low": 6.64,
-          "stock52High": 8.26,
+          "stock52High": 8.16,
           "rank": 3
         },
         {
@@ -5594,7 +5594,6 @@
           "location": "武汉",
           "isKey": true,
           "stockPrices": [
-            217.9,
             203.9,
             210.08,
             207.7,
@@ -5623,9 +5622,10 @@
             208.89,
             224.75,
             223.0,
-            220.98
+            220.98,
+            220.68
           ],
-          "stockCurrent": 220.98,
+          "stockCurrent": 220.68,
           "stock52Low": 198.1,
           "stock52High": 283.38
         },
@@ -5654,7 +5654,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            38.3,
             35.66,
             37.91,
             39.62,
@@ -5683,9 +5682,10 @@
             36.07,
             35.88,
             36.37,
-            35.47
+            35.47,
+            36.5
           ],
-          "stockCurrent": 35.47,
+          "stockCurrent": 36.5,
           "stock52Low": 35.47,
           "stock52High": 48.85
         },
@@ -5714,7 +5714,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            44.91,
             43.0,
             44.85,
             46.0,
@@ -5743,9 +5742,10 @@
             40.05,
             40.0,
             41.27,
-            41.05
+            41.05,
+            42.0
           ],
-          "stockCurrent": 41.05,
+          "stockCurrent": 42.0,
           "stock52Low": 40.0,
           "stock52High": 52.98
         },
@@ -5773,7 +5773,6 @@
           "location": "东莞",
           "isKey": true,
           "stockPrices": [
-            47.59,
             45.64,
             46.2,
             48.04,
@@ -5802,9 +5801,10 @@
             47.06,
             45.07,
             45.9,
-            46.54
+            46.54,
+            48.94
           ],
-          "stockCurrent": 46.54,
+          "stockCurrent": 48.94,
           "stock52Low": 44.69,
           "stock52High": 50.96
         },
@@ -5832,7 +5832,6 @@
           "location": "苏州",
           "isKey": true,
           "stockPrices": [
-            71.7,
             67.6,
             71.47,
             72.7,
@@ -5861,9 +5860,10 @@
             64.01,
             64.37,
             67.09,
-            64.77
+            64.77,
+            64.88
           ],
-          "stockCurrent": 64.77,
+          "stockCurrent": 64.88,
           "stock52Low": 64.01,
           "stock52High": 89.09
         },
@@ -5891,7 +5891,6 @@
           "location": "合肥",
           "isKey": true,
           "stockPrices": [
-            7.11,
             6.54,
             6.64,
             6.57,
@@ -5920,9 +5919,10 @@
             6.33,
             6.25,
             6.47,
-            6.26
+            6.26,
+            6.41
           ],
-          "stockCurrent": 6.26,
+          "stockCurrent": 6.41,
           "stock52Low": 6.23,
           "stock52High": 7.36
         },
@@ -5950,7 +5950,6 @@
           "location": "武汉",
           "isKey": true,
           "stockPrices": [
-            8.78,
             8.12,
             8.29,
             8.65,
@@ -5979,9 +5978,10 @@
             8.21,
             8.17,
             8.32,
-            8.24
+            8.24,
+            8.37
           ],
-          "stockCurrent": 8.24,
+          "stockCurrent": 8.37,
           "stock52Low": 8.12,
           "stock52High": 9.76
         },
@@ -6009,7 +6009,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            76.98,
             76.83,
             84.51,
             88.48,
@@ -6038,9 +6037,10 @@
             107.33,
             103.0,
             102.86,
-            95.89
+            95.89,
+            100.01
           ],
-          "stockCurrent": 95.89,
+          "stockCurrent": 100.01,
           "stock52Low": 75.72,
           "stock52High": 115.33
         },
@@ -6184,7 +6184,6 @@
           "location": "洛阳",
           "isKey": true,
           "stockPrices": [
-            34.31,
             33.6,
             33.28,
             33.89,
@@ -6213,9 +6212,10 @@
             33.62,
             34.17,
             34.88,
-            35.2
+            35.2,
+            35.61
           ],
-          "stockCurrent": 35.2,
+          "stockCurrent": 35.61,
           "stock52Low": 32.49,
           "stock52High": 36.2
         },
@@ -6244,11 +6244,11 @@
           "isKey": true,
           "stockPrices": [
             53.16,
-            78.44
+            76.46
           ],
-          "stockCurrent": 78.44,
+          "stockCurrent": 76.46,
           "stock52Low": 53.16,
-          "stock52High": 78.44
+          "stock52High": 76.46
         },
         {
           "id": "con003",
@@ -6272,7 +6272,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            19.28,
             19.4,
             20.77,
             20.0,
@@ -6301,9 +6300,10 @@
             17.53,
             17.68,
             17.91,
-            17.38
+            17.38,
+            17.79
           ],
-          "stockCurrent": 17.38,
+          "stockCurrent": 17.79,
           "stock52Low": 17.38,
           "stock52High": 22.44
         },
@@ -6328,7 +6328,6 @@
           "location": "温州",
           "isKey": false,
           "stockPrices": [
-            44.34,
             39.97,
             40.5,
             41.91,
@@ -6357,9 +6356,10 @@
             40.89,
             40.98,
             41.81,
-            41.29
+            41.29,
+            41.48
           ],
-          "stockCurrent": 41.29,
+          "stockCurrent": 41.48,
           "stock52Low": 37.78,
           "stock52High": 53.48
         },
@@ -6384,7 +6384,6 @@
           "location": "苏州",
           "isKey": false,
           "stockPrices": [
-            3.83,
             3.61,
             3.71,
             3.66,
@@ -6413,9 +6412,10 @@
             3.68,
             3.67,
             3.76,
-            3.7
+            3.7,
+            3.8
           ],
-          "stockCurrent": 3.7,
+          "stockCurrent": 3.8,
           "stock52Low": 3.52,
           "stock52High": 4.0
         },
@@ -6496,7 +6496,6 @@
           "location": "温州",
           "isKey": false,
           "stockPrices": [
-            14.83,
             14.17,
             14.37,
             14.31,
@@ -6525,9 +6524,10 @@
             14.27,
             14.11,
             14.01,
-            13.84
+            13.84,
+            14.16
           ],
-          "stockCurrent": 13.84,
+          "stockCurrent": 14.16,
           "stock52Low": 13.62,
           "stock52High": 15.5
         },
@@ -6578,7 +6578,6 @@
           "location": "厦门",
           "isKey": true,
           "stockPrices": [
-            34.93,
             34.59,
             35.28,
             35.16,
@@ -6607,9 +6606,10 @@
             33.0,
             33.04,
             32.69,
-            33.65
+            33.65,
+            33.5
           ],
-          "stockCurrent": 33.65,
+          "stockCurrent": 33.5,
           "stock52Low": 32.69,
           "stock52High": 35.52
         },
@@ -6680,7 +6680,6 @@
           "location": "镇江",
           "isKey": false,
           "stockPrices": [
-            29.35,
             26.93,
             28.78,
             29.06,
@@ -6709,9 +6708,10 @@
             28.25,
             28.23,
             28.84,
-            27.87
+            27.87,
+            27.79
           ],
-          "stockCurrent": 27.87,
+          "stockCurrent": 27.79,
           "stock52Low": 26.69,
           "stock52High": 37.51
         },
@@ -6887,7 +6887,6 @@
           "location": "南京",
           "isKey": true,
           "stockPrices": [
-            30.29,
             30.06,
             31.2,
             30.92,
@@ -6916,9 +6915,10 @@
             28.78,
             29.25,
             29.12,
-            28.78
+            28.78,
+            29.32
           ],
-          "stockCurrent": 28.78,
+          "stockCurrent": 29.32,
           "stock52Low": 28.78,
           "stock52High": 37.26
         },
@@ -6944,7 +6944,6 @@
           "location": "上海",
           "isKey": false,
           "stockPrices": [
-            32.16,
             30.18,
             31.89,
             32.03,
@@ -6973,9 +6972,10 @@
             33.68,
             34.08,
             34.54,
-            32.66
+            32.66,
+            32.39
           ],
-          "stockCurrent": 32.66,
+          "stockCurrent": 32.39,
           "stock52Low": 28.09,
           "stock52High": 39.12
         },
@@ -7026,7 +7026,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            25.9,
             24.06,
             24.74,
             25.1,
@@ -7055,9 +7054,10 @@
             25.27,
             25.31,
             25.92,
-            25.51
+            25.51,
+            26.19
           ],
-          "stockCurrent": 25.51,
+          "stockCurrent": 26.19,
           "stock52Low": 23.13,
           "stock52High": 32.62
         },
@@ -7085,7 +7085,6 @@
           "location": "武汉",
           "isKey": true,
           "stockPrices": [
-            8.78,
             8.12,
             8.29,
             8.65,
@@ -7114,9 +7113,10 @@
             8.21,
             8.17,
             8.32,
-            8.24
+            8.24,
+            8.37
           ],
-          "stockCurrent": 8.24,
+          "stockCurrent": 8.37,
           "stock52Low": 8.12,
           "stock52High": 9.76
         },
@@ -7144,7 +7144,6 @@
           "location": "合肥",
           "isKey": true,
           "stockPrices": [
-            7.11,
             6.54,
             6.64,
             6.57,
@@ -7173,9 +7172,10 @@
             6.33,
             6.25,
             6.47,
-            6.26
+            6.26,
+            6.41
           ],
-          "stockCurrent": 6.26,
+          "stockCurrent": 6.41,
           "stock52Low": 6.23,
           "stock52High": 7.36
         },
@@ -7198,7 +7198,6 @@
           "location": "苏州",
           "isKey": false,
           "stockPrices": [
-            1.55,
             1.55,
             1.46,
             1.55,
@@ -7227,9 +7226,10 @@
             1.52,
             1.51,
             1.36,
-            1.5
+            1.5,
+            1.65
           ],
-          "stockCurrent": 1.5,
+          "stockCurrent": 1.65,
           "stock52Low": 1.04,
           "stock52High": 1.72
         },
@@ -7333,7 +7333,6 @@
           "location": "扬州",
           "isKey": false,
           "stockPrices": [
-            34.28,
             31.77,
             32.68,
             32.51,
@@ -7362,9 +7361,10 @@
             33.23,
             33.31,
             33.74,
-            32.85
+            32.85,
+            33.62
           ],
-          "stockCurrent": 32.85,
+          "stockCurrent": 33.62,
           "stock52Low": 30.2,
           "stock52High": 39.2
         },
@@ -7390,7 +7390,6 @@
           "location": "苏州",
           "isKey": false,
           "stockPrices": [
-            16.88,
             15.51,
             16.01,
             16.22,
@@ -7419,9 +7418,10 @@
             13.81,
             13.88,
             14.23,
-            13.61
+            13.61,
+            13.94
           ],
-          "stockCurrent": 13.61,
+          "stockCurrent": 13.94,
           "stock52Low": 13.61,
           "stock52High": 18.3
         },
@@ -7563,7 +7563,6 @@
           "location": "深圳",
           "isKey": true,
           "stockPrices": [
-            44.91,
             43.0,
             44.85,
             46.0,
@@ -7592,9 +7591,10 @@
             40.05,
             40.0,
             41.27,
-            41.05
+            41.05,
+            42.0
           ],
-          "stockCurrent": 41.05,
+          "stockCurrent": 42.0,
           "stock52Low": 40.0,
           "stock52High": 52.98
         },
@@ -7622,7 +7622,6 @@
           "location": "苏州",
           "isKey": true,
           "stockPrices": [
-            71.7,
             67.6,
             71.47,
             72.7,
@@ -7651,9 +7650,10 @@
             64.01,
             64.37,
             67.09,
-            64.77
+            64.77,
+            64.88
           ],
-          "stockCurrent": 64.77,
+          "stockCurrent": 64.88,
           "stock52Low": 64.01,
           "stock52High": 89.09
         }
